@@ -1,0 +1,145 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# Java
+*.class
+*.log
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+hs_err_pid*
+replay_pid*
+
+# IDE - IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# IDE - Eclipse
+.classpath
+.project
+.settings/
+bin/
+
+# IDE - VS Code
+.vscode/
+*.code-workspace
+
+# IDE - NetBeans
+nbproject/private/
+build/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.vite/
+frontend/.cache/
+frontend/coverage/
+frontend/.env
+frontend/.env.local
+frontend/.env.*.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.cache/
+
+# Build artifacts
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+
+# ============================================
+# 个人开发脚本（可选，根据需要取消注释）
+# ============================================
+
+# Windows 个人工具脚本（如果不需要提交到仓库）
+# fix-maven-java.bat
+# fix-maven-java.ps1
+# check-health.ps1
+
+# Linux/Mac 个人工具脚本（如果不需要提交到仓库）
+# 注意：启动脚本（start.sh, start-frontend.sh）通常应该保留在仓库中
+
+# ============================================
+# 数据库相关（可选）
+# ============================================
+
+# 本地数据库文件
+# *.db
+# *.sqlite
+
+# 数据库备份
+# *.sql.backup
+# *.dump
+
+# ============================================
+# 其他
+# ============================================
+
+# 测试覆盖率报告
+coverage/
+.nyc_output/
+
+# 依赖锁定文件（可选，根据团队约定）
+# package-lock.json
+# yarn.lock
+
+# 本地配置文件（包含敏感信息）
+application-local.properties
+application-dev.properties
+
